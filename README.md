@@ -3,7 +3,7 @@
 
 A Python pipeline that uses free Landsat 8/9 surface reflectance data to map iron-oxide and laterite anomalies, using spectral band ratios, Crósta PCA and unsupervised K-Means clustering. Built as a second-year Mine Surveying assignment (Remote Sensing and GIS Applications in Geosciences).
 
-![Summary panel](outputs/output_00_SUMMARY.png)
+![Summary panel](output_00_SUMMARY.png)
 
 ## Pipeline
 
