@@ -26,9 +26,9 @@ A Python pipeline that uses free Landsat 8/9 surface reflectance data to map iro
 - **K-Means (k = 3)** separated the scene into vegetation/forest (~68%), iron-rich laterite (~5%) and bare soil/mixed (~27%).
 - The index maps, PCA and clustering all point to the same northern zone.
 
-![PCA](outputs/output_09_pca_crosta.png)
-![K-Means clusters](outputs/output_10_kmeans_clusters.png)
-![Silhouette scores](outputs/output_11_silhouette.png)
+![PCA](output_09_pca_crosta.png)
+![K-Means clusters](output_10_kmeans_clusters.png)
+![Silhouette scores](soutput_11_silhouette.png)
 
 ## Validation and limitations
 
