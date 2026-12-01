@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Raw satellite data (too large for GitHub)
+*.TIF
+*.tif
+*.zip
+*.tar
+*.tar.gz
+data/
+
+# OS / editor / Word temp files
+.DS_Store
+Thumbs.db
+~$*.docx
